@@ -332,3 +332,44 @@ ol li::marker {
     border-radius: 0 0 6px 6px;
   }
 }
+
+/* ====== SOFTWARE LOGOS ====== */
+
+.software-logo {
+  float: right;
+  width: 220px;
+  height: 100px;
+  object-fit: contain;
+  margin: 0.5rem 0 1rem 1.5rem;
+}
+
+@media (max-width: 600px) {
+  .software-logo {
+    float: none;
+    display: block;
+    margin: 1rem auto;
+    max-width: 100%;
+  }
+}
+
+/* ====== FULL-WIDTH RESEARCH FIGURES ====== */
+
+.research-figure {
+  clear: both;
+  max-width: 700px;
+  margin: 1.5rem auto;
+  text-align: center;
+}
+
+.research-figure img {
+  width: 100%;
+  height: auto;
+  border-radius: 6px;
+}
+
+.research-figure figcaption {
+  font-size: 0.85rem;
+  color: #555;
+  margin-top: 0.5rem;
+  line-height: 1.4;
+}
